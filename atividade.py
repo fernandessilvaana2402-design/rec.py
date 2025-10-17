@@ -1,6 +1,8 @@
-nome : str = "micelly"
-idade : int = 16
-altura : float = 1.63
-ativo : bool = True 
+num1 : int = 10
+num2 : float = 15
+soma = num1 + num2
+divisão = num1 / num2
+multiplicação = num1 * num2
+subtração = num1 - num2
 
-print ( f"meu nome é: {nome}, minha idade é;  {idade}, tenho {altura} de altura.")
+print(f"a soma é:, {soma}, a divisão é :, {divisão}, a subtração é :, {subtração}, e a multiplicação é :, {multiplicação}")
